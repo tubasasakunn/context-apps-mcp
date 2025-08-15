@@ -1,4 +1,5 @@
 # Context Apps MCP
+[![Trust Score](https://archestra.ai/mcp-catalog/api/badge/quality/tubasasakunn/context-apps-mcp)](https://archestra.ai/mcp-catalog/tubasasakunn__context-apps-mcp)
 
 **AI-powered productivity suite** connecting Todo, Idea, Journal, and Timer apps with Claude via Model Context Protocol.
 
