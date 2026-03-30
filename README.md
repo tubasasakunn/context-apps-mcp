@@ -25,6 +25,10 @@
 }
 ```
 
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/tubasasakunn-context-apps-mcp).
+
 ## Available Apps
 
 Download all apps from App Store to unlock full functionality:
